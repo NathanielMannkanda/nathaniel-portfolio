@@ -11,7 +11,7 @@ const smileClasses =
   "pointer-events-none absolute inset-0 flex items-center justify-center text-lg opacity-0"
 
 const openResume = () => {
-  window.open("/CV/Nathaniel-Mankanda-Cv.pdf", "_blank", "noopener,noreferrer")
+  window.open("/CV/Nathaniel_Resume.pdf", "_blank", "noopener,noreferrer")
   console.log("THX :) ... CV opened")
 }
 
